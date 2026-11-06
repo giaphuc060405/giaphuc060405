@@ -13,7 +13,7 @@ Tôi là người mới bắt đầu, đang trên con đường học tập đ�
   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Typescript.svg/1280px-Typescript.svg.png" width="50" height="50" alt="TypeScript" />
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZoHXu9r19UIOR3pcOGGZnRQbaWkpMV3Cn9X38zIkUyg&s=10" width="50" height="50" alt="React" />
    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShIdpmAM4l6ifTIFwCPjaMBsFJnY6otNl5FFbW2RpLmHh9APqc4-tZ23Y&s=10" width="50" height="50" alt="TailwindCSS" />
-  <img src="https://www.findarticles.com/wp-content/uploads/2026/02/supabase_edited_1772254874.png" width="50" height="50" alt="Supabase" />
+  <img src="https://ftbcsakniggtngqnqahj.supabase.co/storage/v1/object/public/product-images/product-images/product-1776759438778.png" width="50" height="50" alt="Supabase" />
 </p>
 
 ## Chỉ số Github
