@@ -1,10 +1,4 @@
-Hello, my name is Từ Hoàng Gia Phúc
-
-I'm aspiring to be a software developer (Intern/Fresher)
-
 ## About me
-Final-year Information Technology student at Hoa Sen University (GPA: 3.54/4), completing coursework in December 2026 and available for full-time roles / graduation internship from January 2027.
-
 I enjoy building reliable web applications across backend APIs, relational databases, and modern frontends—hands-on with JavaScript, TypeScript, Node.js, MySQL, and React. Backed by strong problem-solving skills and fluent English.
 
 ## Core
