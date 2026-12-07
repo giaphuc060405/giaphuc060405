@@ -1,5 +1,5 @@
 ## About me
-I enjoy building applications across backend APIs with Java, relational databases with PostgreSQL, and modern frontends—hands-on with JavaScript, TypeScript, Node.js and React.
+I enjoy building backend with Java, databases with PostgreSQL and frontend with Javascript, Typescript, Node.js and React
 
 ## Core
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
