@@ -1,4 +1,4 @@
-For me, programming is like an adventure, full of mysteries and wonders to discover, learn and solve.
+I enjoy building web UI with React, Tailwind CSS and backend with Java and PostgreSQL.
 
 ## Core
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
