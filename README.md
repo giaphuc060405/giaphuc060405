@@ -1,4 +1,4 @@
-For me, programming is an adventure. Full of wonders and mysteries to discover and learn
+I enjoy building web applications with Javascript, Typescript, React and Node.js
 
 ## Programming Tools
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
